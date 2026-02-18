@@ -101,51 +101,50 @@ inventory-management-system/
 │
 ├── asset/
 │
-├── client/                     # Frontend (React + TypeScript)
-│   ├── public/
-│   ├── src/
-│   │   ├── assets/
-│   │   ├── components/
-│   │   │   ├── Charts/
-│   │   │   ├── layout/
-│   │   │   ├── modal/
-│   │   │   ├── product/
-│   │   │   ├── query-filters/
-│   │   │   ├── tables/
-│   │   │   ├── CustomInput.tsx
-│   │   │   ├── Loader.tsx
-│   │   │   └── SearchInput.tsx
-│   │   ├── constant/
-│   │   ├── lib/
-│   │   ├── pages/
-│   │   ├── redux/
-│   │   ├── routes/
-│   │   ├── types/
-│   │   ├── utils/
-│   │   ├── App.tsx
-│   │   ├── main.tsx
-│   │   └── index.css
+├── client/ # Frontend (React + TypeScript)
+│ ├── public/
+│ ├── src/
+│ │ ├── assets/
+│ │ ├── components/
+│ │ │ ├── Charts/
+│ │ │ ├── layout/
+│ │ │ ├── modal/
+│ │ │ ├── product/
+│ │ │ ├── query-filters/
+│ │ │ ├── tables/
+│ │ │ ├── CustomInput.tsx
+│ │ │ ├── Loader.tsx
+│ │ │ └── SearchInput.tsx
+│ │ ├── constant/
+│ │ ├── lib/
+│ │ ├── pages/
+│ │ ├── redux/
+│ │ ├── routes/
+│ │ ├── types/
+│ │ ├── utils/
+│ │ ├── App.tsx
+│ │ ├── main.tsx
+│ │ └── index.css
 │
-├── server/                     # Backend (Node + Express + TS)
-│   ├── src/
-│   │   ├── config/
-│   │   ├── constant/
-│   │   ├── errors/
-│   │   ├── interfaces/
-│   │   ├── lib/
-│   │   ├── middlewares/
-│   │   ├── modules/
-│   │   ├── routes/
-│   │   ├── utils/
-│   │   ├── app.ts
-│   │   └── server.ts
-│   ├── .env.default
-│   ├── tsconfig.json
-│   ├── package.json
-│   └── vercel.json
+├── server/ # Backend (Node + Express + TS)
+│ ├── src/
+│ │ ├── config/
+│ │ ├── constant/
+│ │ ├── errors/
+│ │ ├── interfaces/
+│ │ ├── lib/
+│ │ ├── middlewares/
+│ │ ├── modules/
+│ │ ├── routes/
+│ │ ├── utils/
+│ │ ├── app.ts
+│ │ └── server.ts
+│ ├── .env.default
+│ ├── tsconfig.json
+│ ├── package.json
+│ └── vercel.json
 │
 └── README.md
-
 
 
 
